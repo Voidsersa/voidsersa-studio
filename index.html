@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voidsersa Studio — создание современных сайтов, Telegram-ботов и цифровых решений.">
+  <meta name="theme-color" content="#0b0b12">
+  <title>Voidsersa Studio — цифровые решения</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">V</span> Voidsersa<span>Studio</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav id="siteNav">
+      <a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#about">О студии</a><a class="nav-cta" href="#contact">Обсудить проект</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> НЕЗАВИСИМАЯ DIGITAL-СТУДИЯ</div>
+        <h1>Создаём цифровые решения, <em>которые работают.</em></h1>
+        <p class="hero-text">Современные сайты, Telegram-боты и полезные автоматизации для людей и небольших компаний.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Смотреть проекты <b>↗</b></a><a class="button secondary" href="#contact">Обсудить задачу</a></div>
+        <div class="hero-note"><span class="pulse"></span> Открыты к новым проектам</div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb"></div>
+        <div class="code-window">
+          <div class="window-top"><div><i></i><i></i><i></i></div><span>digital_experience.js</span></div>
+          <div class="code-lines">
+            <p><span class="muted">01</span> <b>const</b> idea = <strong>"ваша идея"</strong>;</p>
+            <p><span class="muted">02</span> <b>const</b> design = <strong>"современно"</strong>;</p>
+            <p><span class="muted">03</span> <b>const</b> result = <em>build(idea);</em></p>
+            <p><span class="muted">04</span></p>
+            <p><span class="muted">05</span> <span class="success">✓ Проект готов к запуску</span></p>
+          </div>
+          <div class="window-footer"><span>VOIDSERSA STUDIO</span><span>● ONLINE</span></div>
+        </div>
+        <div class="floating-tag tag-top">✦ Чистый дизайн</div><div class="floating-tag tag-bottom">⌘ Умные решения</div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><div class="eyebrow">ЧТО МЫ ДЕЛАЕМ</div><h2>Инструменты для <em>вашего роста</em></h2><p>От идеи до работающего цифрового продукта.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌘</div><h3>Создание сайтов</h3><p>Адаптивные сайты-визитки, лендинги и страницы услуг с современным дизайном.</p><span>HTML · CSS · JavaScript</span></article>
+        <article class="service-card"><div class="service-icon">✉</div><h3>Telegram-боты</h3><p>Боты для заявок, уведомлений и простых задач, которые экономят время.</p><span>Telegram · API</span></article>
+        <article class="service-card"><div class="service-icon">⚡</div><h3>Автоматизация</h3><p>Небольшие скрипты и интеграции, помогающие убрать повторяющуюся работу.</p><span>JavaScript · Integrations</span></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading"><div class="eyebrow">ИЗБРАННЫЕ РАБОТЫ</div><h2>Проекты, которые <em>говорят за себя</em></h2><p>Первый демонстрационный проект студии.</p></div>
+      <article class="project-card">
+        <div class="project-preview">
+          <div class="mock-browser"><div class="browser-bar"><i></i><i></i><i></i><span>pc-master-demo</span></div><div class="mock-content"><div class="mock-brand">PC <b>MASTER</b></div><div class="mock-title">Технологии должны<br><strong>работать.</strong></div><div class="mock-line"></div><div class="mock-button">Оставить заявку</div><div class="mock-device"></div></div></div>
+        </div>
+        <div class="project-info"><div class="project-type">САЙТ · TELEGRAM · АДАПТИВНЫЙ ДИЗАЙН</div><h3>PC MASTER</h3><p>Демонстрационный сайт компьютерного сервиса. Реализованы адаптивный интерфейс, мобильное меню и отправка заявок в Telegram через Cloudflare Workers.</p><div class="chips"><span>HTML/CSS</span><span>JavaScript</span><span>Cloudflare</span></div><a class="text-link" href="https://voidsersa.github.io/pc-master-demo/" target="_blank" rel="noopener">Открыть проект <b>↗</b></a></div>
+      </article>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-panel"><div class="eyebrow">О VOIDSERSA STUDIO</div><h2>Небольшая студия.<br><em>Большое внимание</em><br>к деталям.</h2><p>Мы создаём компактные и понятные цифровые решения. В работе делаем ставку на аккуратный интерфейс, удобство использования и практическую пользу.</p><div class="about-stat"><strong>01</strong><span>проект в портфолио<br>и новые идеи в работе</span></div></div>
+      <div class="about-side"><div class="side-symbol">V<span>.</span></div><p>Каждый хороший проект начинается с простого разговора о задаче.</p><a href="#contact" class="text-link">Расскажите о своей идее ↗</a></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-copy"><div class="eyebrow">ЕСТЬ ИДЕЯ?</div><h2>Давайте создадим<br><em>что-то полезное.</em></h2><p>Опишите задачу — мы свяжемся с вами в Telegram.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label>Ваше имя<input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required maxlength="100"></label>
+        <label>Телефон или Telegram<input id="phone" name="phone" type="text" placeholder="@username или номер" required maxlength="50"></label>
+        <label>Расскажите о задаче<textarea id="problem" name="problem" rows="4" placeholder="Какой сайт или бот вам нужен?" required maxlength="2000"></textarea></label>
+        <button class="button primary submit-button" type="submit">Отправить заявку <b>↗</b></button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+        <small>Нажимая кнопку, вы соглашаетесь на обработку данных для ответа на ваш запрос.</small>
+      </form>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="#home"><span class="logo-mark">V</span> Voidsersa<span>Studio</span></a><p>© 2026 Voidsersa Studio. Демонстрационное портфолио.</p><a href="#home">Наверх ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
