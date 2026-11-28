@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Закажите современный сайт или Telegram-бота в Voidsersa Studio.">
+  <title>Заказать проект — Voidsersa Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .order-hero {
+      padding: 100px 24px 65px;
+      text-align: center;
+    }
+    .order-hero h1 {
+      font-size: clamp(36px, 6vw, 62px);
+      margin: 20px 0;
+    }
+    .order-hero h1 em,
+    .order-step strong {
+      color: #a77bff;
+    }
+    .order-hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #aaa9bb;
+      line-height: 1.8;
+    }
+    .order-content {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 20px 24px 90px;
+    }
+    .order-content h2 {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    .order-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .order-step {
+      padding: 28px;
+      border: 1px solid rgba(157,104,255,.2);
+      border-radius: 18px;
+      background: #171722;
+    }
+    .order-step strong {
+      font-size: 28px;
+    }
+    .order-step h3 {
+      margin: 15px 0 10px;
+    }
+    .order-step p,
+    .order-info p {
+      color: #aaa9bb;
+      line-height: 1.7;
+    }
+    .order-info {
+      margin: 55px 0;
+      padding: 30px;
+      border-radius: 18px;
+      background: #171722;
+      border: 1px solid rgba(157,104,255,.2);
+    }
+    .order-info h2 {
+      text-align: left;
+      margin-bottom: 15px;
+    }
+    .order-contact {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .order-contact h2 {
+      text-align: center;
+    }
+    .order-contact > p {
+      color: #aaa9bb;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    @media(max-width:700px) {
+      .order-steps {
+        grid-template-columns: 1fr;
+      }
+      .order-hero {
+        padding-top: 75px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">V</span> Voidsersa<span>Studio</span>
+    </a>
+    <a class="nav-cta" href="index.html">На главную</a>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="eyebrow">ВАШ ПРОЕКТ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+      <h1>Давайте создадим<br><em>что-то крутое.</em></h1>
+      <p>
+        Расскажите нам о своей идее. Мы обсудим задачу,
+        подберём подходящее решение и поможем воплотить его в жизнь.
+      </p>
+    </section>
+
+    <section class="order-content">
+      <h2>Как проходит работа</h2>
+
+      <div class="order-steps">
+        <article class="order-step">
+          <strong>01</strong>
+          <h3>Обсуждение</h3>
+          <p>Вы рассказываете о своей идее, целях и пожеланиях.</p>
+        </article>
+
+        <article class="order-step">
+          <strong>02</strong>
+          <h3>Разработка</h3>
+          <p>Мы согласовываем стоимость и сроки, затем создаём проект.</p>
+        </article>
+
+        <article class="order-step">
+          <strong>03</strong>
+          <h3>Запуск</h3>
+          <p>Проверяем результат, вносим согласованные правки и передаём готовый проект.</p>
+        </article>
+      </div>
+
+      <div class="order-info">
+        <h2>Сроки и оплата</h2>
+        <p>
+          Сроки зависят от сложности проекта. Небольшой сайт может
+          быть готов быстрее, чем многостраничный проект или бот.
+        </p>
+        <p>
+          Стоимость и порядок оплаты согласовываются заранее,
+          до начала разработки. Никаких неожиданных платежей.
+        </p>
+      </div>
+
+      <div class="order-contact" id="contact">
+        <h2>Расскажите о своей задаче</h2>
+        <p>Оставьте контакты — мы получим заявку в Telegram и ответим вам.</p>
+
+        <form class="contact-form" id="contactForm">
+          <label>
+            Ваше имя
+            <input id="name" name="name" type="text"
+              placeholder="Как к вам обращаться?" required maxlength="100">
+          </label>
+
+          <label>
+            Телефон или Telegram
+            <input id="phone" name="phone" type="text"
+              placeholder="@username или номер" required maxlength="50">
+          </label>
+
+          <label>
+            Что нужно разработать?
+            <textarea id="problem" name="problem" rows="5"
+              placeholder="Опишите вашу идею, желаемый результат и примерный бюджет"
+              required maxlength="2000"></textarea>
+          </label>
+
+          <button class="button primary submit-button" type="submit">
+            Отправить заявку <b>↗</b>
+          </button>
+
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+          <small>Нажимая кнопку, вы соглашаетесь на обработку данных для ответа на ваш запрос.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">V</span> Voidsersa<span>Studio</span>
+    </a>
+    <p>© 2026 Voidsersa Studio. Демонстрационное портфолио.</p>
+    <a href="index.html">На главную ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
