@@ -63,3 +63,19 @@
         padding: 70px 0;
     }
 }
+.pricing-button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 28px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #8b5cf6, #6d45d9);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.pricing-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.35);
+}
